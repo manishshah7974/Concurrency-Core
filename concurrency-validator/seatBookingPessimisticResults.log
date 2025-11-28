@@ -1,0 +1,70 @@
+
+[4] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_4"
+}
+RESPONSE: "Seat already booked!"
+
+[3] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_3"
+}
+RESPONSE: "Seat booked with Pessimistic Lock!"
+
+[10] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_10"
+}
+RESPONSE: "Seat already booked!"
+
+[9] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_9"
+}
+RESPONSE: "Seat already booked!"
+
+[7] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_7"
+}
+RESPONSE: "Seat already booked!"
+
+[1] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_1"
+}
+RESPONSE: "Seat already booked!"
+
+[5] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_5"
+}
+RESPONSE: "Seat already booked!"
+
+[6] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_6"
+}
+RESPONSE: "Seat already booked!"
+
+[8] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_8"
+}
+RESPONSE: "Seat already booked!"
+
+[2] ----------------------
+REQUEST: {
+  "seatId": 336,
+  "updatedBy": "Manish_2"
+}
+RESPONSE: "Seat already booked!"

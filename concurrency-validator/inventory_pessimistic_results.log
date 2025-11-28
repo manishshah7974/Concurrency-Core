@@ -1,0 +1,816 @@
+
+[91] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_11"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 98"
+
+[20] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_20"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 99"
+
+[58] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_18"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 97"
+
+[80] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_20"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 96"
+
+[79] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_19"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 95"
+
+[50] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_10"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 94"
+
+[66] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_6"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 93"
+
+[36] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_16"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 92"
+
+[83] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_3"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 91"
+
+[25] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_5"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 90"
+
+[101] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_6_Inventory_1"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 89"
+
+[87] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_7"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 88"
+
+[26] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_6"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 87"
+
+[73] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_13"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 86"
+
+[70] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_10"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 85"
+
+[43] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_3"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 84"
+
+[102] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_6_Inventory_2"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 83"
+
+[40] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_20"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 82"
+
+[41] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_1"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 81"
+
+[54] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_14"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 80"
+
+[17] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_17"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 79"
+
+[6] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_6"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 78"
+
+[63] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_3"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 77"
+
+[38] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_18"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 76"
+
+[60] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_20"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 75"
+
+[8] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_8"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 74"
+
+[48] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_8"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 73"
+
+[30] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_10"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 72"
+
+[72] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_12"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 71"
+
+[92] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_12"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 70"
+
+[89] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_9"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 69"
+
+[86] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_6"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 68"
+
+[16] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_16"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 67"
+
+[10] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_10"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 66"
+
+[42] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_2"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 65"
+
+[78] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_18"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 64"
+
+[57] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_17"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 63"
+
+[59] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_19"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 62"
+
+[49] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_9"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 61"
+
+[75] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_15"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 60"
+
+[67] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_7"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 59"
+
+[28] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_8"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 58"
+
+[90] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_10"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 57"
+
+[47] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_7"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 56"
+
+[31] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_11"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 55"
+
+[14] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_14"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 54"
+
+[22] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_2"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 53"
+
+[27] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_7"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 52"
+
+[85] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_5"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 51"
+
+[100] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_20"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 50"
+
+[61] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_1"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 49"
+
+[82] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_2"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 48"
+
+[99] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_19"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 47"
+
+[74] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_14"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 46"
+
+[33] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_13"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 45"
+
+[29] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_9"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 44"
+
+[96] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_16"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 43"
+
+[45] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_5"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 42"
+
+[51] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_11"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 41"
+
+[55] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_15"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 40"
+
+[64] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_4"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 39"
+
+[69] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_9"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 38"
+
+[13] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_13"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 37"
+
+[65] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_5"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 36"
+
+[76] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_16"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 35"
+
+[97] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_17"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 34"
+
+[1] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_1"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 33"
+
+[32] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_12"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 32"
+
+[46] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_6"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 31"
+
+[71] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_11"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 30"
+
+[84] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_4"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 29"
+
+[18] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_18"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 28"
+
+[7] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_7"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 27"
+
+[94] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_14"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 26"
+
+[9] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_9"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 25"
+
+[81] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_1"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 24"
+
+[53] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_13"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 23"
+
+[98] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_18"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 22"
+
+[4] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_4"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 21"
+
+[93] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_13"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 20"
+
+[39] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_19"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 19"
+
+[11] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_11"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 18"
+
+[52] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_12"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 17"
+
+[34] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_14"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 16"
+
+[95] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_15"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 15"
+
+[23] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_3"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 14"
+
+[15] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_15"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 13"
+
+[35] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_15"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 12"
+
+[44] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_4"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 11"
+
+[24] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_4"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 10"
+
+[68] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_8"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 9"
+
+[21] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_1"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 8"
+
+[62] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_2"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 7"
+
+[56] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_3_Inventory_16"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 6"
+
+[2] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_2"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 5"
+
+[19] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_19"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 4"
+
+[37] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_2_Inventory_17"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 3"
+
+[5] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_5"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 2"
+
+[12] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_12"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 1"
+
+[88] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_5_Inventory_8"
+}
+RESPONSE: "Inventory updated successfully. Remaining quantity: 0"
+
+[77] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_4_Inventory_17"
+}
+RESPONSE: "Insufficient stock"
+
+[3] ----------------------
+REQUEST: {
+  "inventoryId": 1,
+  "quantityToDeduct": 1,
+  "updatedBy": "Manish_Run_1_Inventory_3"
+}
+RESPONSE: "Insufficient stock"
